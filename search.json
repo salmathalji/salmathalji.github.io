@@ -1,37 +1,79 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Thomas Rose",
-    "section": "",
-    "text": "Update the YAML header. you can check out different layouts of the pre-formatted part at https://quarto.org/docs/websites/website-about.html#templates\nUpdate the legal notice\nWrite a short introduction about you\ndelete this section\n\n\n  \n \nHere goes the information about you.\n \n  \n   \n  \n    \n     twitter\n  \n  \n    \n     Github"
-  },
-  {
-    "objectID": "about.html#tasks-for-this-page",
-    "href": "about.html#tasks-for-this-page",
-    "title": "Thomas Rose",
-    "section": "",
-    "text": "Update the YAML header. you can check out different layouts of the pre-formatted part at https://quarto.org/docs/websites/website-about.html#templates\nUpdate the legal notice\nWrite a short introduction about you\ndelete this section\n\n\n  \n \nHere goes the information about you.\n \n  \n   \n  \n    \n     twitter\n  \n  \n    \n     Github"
-  },
-  {
-    "objectID": "about.html#legal-notice",
-    "href": "about.html#legal-notice",
-    "title": "Thomas Rose",
-    "section": "Legal Notice",
-    "text": "Legal Notice\nProvider according to § 5 TMG is:\nThomas Rose\nFahrenheitstr. 52\n44879 Bochum\nGermany\nPhone +49 1522 3176524\nE-Mail: thomas.rose [at] daad-alumni.de"
-  },
-  {
-    "objectID": "about.html#privacy",
-    "href": "about.html#privacy",
-    "title": "Thomas Rose",
-    "section": "Privacy",
-    "text": "Privacy\nThis webpage does not use any cookies. It does not collect, store or process personal data. The website is hosted by GitHub Inc. using GitHub pages. The privacy statement of Github is available here."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "This is the Home page of your web site.",
+    "title": "Salma M. Thalji",
     "section": "",
-    "text": "This is the Home page of your web site.\nDon’t forget to update the YAML configuration of the webpage in the _quarto.yml and on this page! You can also try out different themes in the configuration file. The available themes are listed at https://quarto.org/docs/output-formats/html-themes.html#overview\nTo learn more about quarto: https://quarto.org\nInclude here anything that might be of interest, such as projects, publications, …"
+    "text": "PhD Candidate in Neural Information Processing\nCircadian Neuroscience · Research Software Engineering\nUniversity of Tübingen · Max Planck Institute for Biological Cybernetics · Technical University of Munich\n📧 salma.thalji@tum.de ORCID LinkedIn"
+  },
+  {
+    "objectID": "index.html#vision",
+    "href": "index.html#vision",
+    "title": "Salma M. Thalji",
+    "section": "Vision",
+    "text": "Vision\nDrawing on my training in electrical engineering, neuroinformatics and circadian neuroscience, my vision is to help create a world where people can clearly understand how their everyday environments influence their wellbeing. I want wearable sensing, computational methods and AI to transform continuously monitored physiological signals, behavioral habits and environmental exposures into insights that feel personal, practical, and empowering. I’m committed to being a leader in the health exposome movement and designing inclusive tools that honor gender, cultural and environmental diversity."
+  },
+  {
+    "objectID": "index.html#snapshot",
+    "href": "index.html#snapshot",
+    "title": "Salma M. Thalji",
+    "section": "Snapshot",
+    "text": "Snapshot\n\nAreas: Circadian neuroscience; neuroinformatics; physiological and environmental sensing; research software engineering\nCurrent roles:\n\nResearch Software Engineer, Translational Sensory & Circadian Neuroscience Unit (tSCN), Technical University of Munich\nPhD Researcher, Translational Sensory & Circadian Neuroscience Unit (tSCN), Max Planck Institute for Biological Cybernetics\n\nInterests: Health wearables; exposome science; computational chronobiology; inclusive technology design; open science"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Salma M. Thalji",
+    "section": "Education",
+    "text": "Education\n\nEberhard Karls University of Tübingen – Graduate Training Centre of Neuroscience\n\n\nDoctoral Student, Neural Information Processing\n\n\nApril 2019 – present\n\n\n\nTübingen, Germany\n\n\nAdvisor: Prof. Dr. Manuel Spitschan (January 2024 – present)\n\nAdvisors: Prof. Dr. Andreas Bartels / Prof. Dr.-Ing. Cristóbal Curio (April 2019 – December 2023) Due to end of funding and support, switched PhD project\n\n\n\nMaster of Science, Neural Information Processing\n\n\nDecember 2017\n\n\n\nOverall Grade: 1.4 (German system)\n\n\n\nUniversity of Illinois – Department of Electrical & Computer Engineering\n\n\nGraduate Researcher, Electrical Engineering\n\n\nAugust 2006 – August 2010\n\n\n\nUrbana-Champaign, IL, USA\n\n\nEmphasis: Neural Signal Processing\n\nGPA: 3.79 / 4.00\n\n\n\nBachelor of Science, Electrical Engineering, with Honors\n\n\nAugust 2002 – May 2006\n\n\n\nMinors: Bioengineering; Technology & Management\n\nGPA: 3.76 / 4.00"
+  },
+  {
+    "objectID": "index.html#doctoral-research-experience",
+    "href": "index.html#doctoral-research-experience",
+    "title": "Salma M. Thalji",
+    "section": "Doctoral Research Experience",
+    "text": "Doctoral Research Experience\n\nTranslational Sensory & Circadian Neuroscience Unit (tSCN Unit)\n\n\nResearch Software Engineer – Technical University of Munich\n\n\nFebruary 2025 – present\n\n\n\nMunich & Tübingen, Germany\n\nProject: GLEE (Global Light Exposure and Experience)\nAn international open-science initiative developing interoperable infrastructure for wearable light exposure and optical radiation research\n\nLead the development of the Global Light Commons, an open-source ecosystem for standardized metadata, validation, discovery, and analysis of wearable light exposure datasets\nCollaborate with international researchers to develop community standards supporting interoperable light exposure and exposome research\nDevelop software infrastructure for large-scale validation and characterization of wearable light exposure datasets\n\n\n\nPhD Researcher – Max Planck Institute for Biological Cybernetics\n\n\nJanuary 2024 – present\n\n\nResearch focus: Wearable light exposure, physiological signal processing, and circadian neuroscience\n\nCharacterize temporal patterns of real-world wearable light exposure to identify person-specific exposure profiles and examine their relationships with sleep-wake behavior and circadian timing\nDeveloped dlmoR, an open-source R package for reproducible estimation of dim light melatonin onset (DLMO), published in the Journal of Biological Rhythms\nCo-led physiological data collection during a forced desynchrony protocol and analyzed multimodal physiological datasets: continuous glucose monitoring, temperature, electrocardiography, blood pressure\n\n\n\nCognitive Systems Laboratory\n\n\nGraduate Researcher – University of Tübingen / Reutlingen University\n\n\nApril 2019 – December 2024\n\n\n\nTübingen / Reutlingen, Germany\n\nResearch focus: Facial visuomotor adaptation and vibrotactile perceptual aftereffects\n\nBuilt Python pipelines for extracting facial kinematics from real-time facial motion capture (VICON) and toolkits for behavioral and motion signal processing\nDesigned Unity-based visuomotor adaptation and tactile psychophysics experiments"
+  },
+  {
+    "objectID": "index.html#select-research-outputs",
+    "href": "index.html#select-research-outputs",
+    "title": "Salma M. Thalji",
+    "section": "Select Research Outputs",
+    "text": "Select Research Outputs\n\nPeer-reviewed publications\n\nThalji, S. M., & Spitschan, M. (2026). dlmoR: An open-source R package for the dim-light melatonin onset (DLMO) hockey-stick method. Journal of Biological Rhythms, 41(3), 301–323. https://doi.org/10.1177/07487304251389994\nSpitschan, M., Biller, A. M., Broszio, K., Fischer, E., Hegewald, J., Rabstein, S., Saathoff, E., Smolders, K., Thalji, S. M., Weigelt, S., & Weiskopf, D. (2026). Ocular light and optical radiation exposure as a modifiable environmental determinant of health: Expert consensus on research gaps and priorities. BMC Medicine, 24, 119. https://doi.org/10.1186/s12916-025-04608-8\n\n\n\nPreprints\n\nHeinrichs, H. S.†, Zanoli, C.†, Thalji, S. M.†, Gagelmann, L., Kilic, E., & Spitschan, M. (2026). Circadian multimodal physiological, ocular and behavioural data from a 40-hour forced-desynchrony protocol. bioRxiv. https://doi.org/10.64898/2026.10.28.762537\n† contributed equally and share first authorship\n\n\n\nManuscript in preparation\n\nThalji, S. M., Zauner, J., Tsukimori, E., & Spitschan, M. The Global Light Commons: An infrastructure and community framework for light exposure in human exposome research. Manuscript in preparation for submission to Scientific Data.\n\n\n\nOral presentations\n\nThalji, S. M. (2026, March 4). An integrated open-source ecosystem for the storage and analysis of light exposure and visual experience data. deRSE Conference 2026, Young Researchers Present Domain Applications Session, University of Stuttgart, Germany.\n\n\n\nPoster presentations\n\nThalji, S. M., Zauner, J., Tsukimori, E., Akuffo, K., Didikoglu, A., Kalavally, V., Ostrin, L., Patterson Gentile, C., Sancho Salas, A., van Duijnhoven, J., & Spitschan, M. (2026, September 11–13). Reproducible and interoperable light exposomics with the Global Light Commons.\n37th Annual Meeting of the Society for Light, Rhythms, and Circadian Health (SLRCH 2026), Milan, Italy.\nThalji, S. M., Zauner, J., Tsukimori, E., & Spitschan, M. (2026, April 27–29). Global Light Commons: An infrastructure and community framework for light exposure in human exposome research.\nThe Global Exposome Summit 2026, Sitges, Spain.\nThalji, S. M., Tsukimori, E., Zauner, J., & Spitschan, M. (2026, February 25–26). Global Light Commons: Eine Open-Source-Infrastruktur für reproduzierbare und interoperable Lichtexpositionsforschung.\n13th Symposium Licht und Gesundheit (LuG 2026), Dortmund, Germany.\nThalji, S. M., & Spitschan, M. (2025, August 24–28). dlmoR: An open-source R package for the dim-light melatonin onset (DLMO) hockey-stick method.\nXVIII Congress of the European Biological Rhythms Society (EBRS 2025), Lübeck, Germany.\nThalji, S. M., Heinrichs, H. S., & Spitschan, M. (2024, June 20–22). Estimating the downstream perturbative effects of light stimuli used to probe the circadian modulation of retinal function.\n35th Annual Meeting of the Society for Light Treatment and Biological Rhythms (SLTBR 2024), Prague, Czech Republic.\nThalji, S. M., Rehmann, M., & Curio, C. (2020, September). Perceptual tactile aftereffects around the waist: Insights on the design of stimulation type.\nEurohaptics Conference 2020, Leiden, The Netherlands."
+  },
+  {
+    "objectID": "index.html#leadership-engagement",
+    "href": "index.html#leadership-engagement",
+    "title": "Salma M. Thalji",
+    "section": "Leadership & Engagement",
+    "text": "Leadership & Engagement\n\n\nInstitute for Research Software Fellow – UK Institute for Research Software (2026 cohort)\n\n\nDecember 2025 – present\n\n\nLeading the development of a chronobiology community of practice that embraces research software as an integral part of scientific practice and promotes shared, reusable tools as scientific assets\n\n\nWorkshop Co-lead – SSI Collaborations Workshop 2026 (CW26)\n\n\nApril 2026\n\n\n\nBelfast, Northern Ireland\n\nRSE across languages: How do we strengthen collaboration and community? – spoken-language diversity and inclusion\n\n\nOpen Science Days – Max Planck Digital Library\n\n\nNovember 2025\n\n\n\nHarnack-Haus, Berlin, Germany\n\nLightning Talk Speaker – Global Light Commons: Open Science and Epistemic Equity\n\n\n37th Annual Meeting of the Society for Light, Rhythms, and Circadian Health (SLRCH 2026)\n\n\nSeptember 2026\n\n\n\nMilan, Italy\n\nPanel Moderator/Co-Chair – Data, Devices, and Drug Timing: Innovations in Chronotherapy\n\n\nCongress of the European Biological Rhythms Society 2025\n\n\nAugust 2025\n\n\n\nLübeck, Germany\n\nPanel Moderator/Co-Chair – Symposium 7: Circadian Medicine – Detecting the Clock\n\n\nSoapbox Science\n\n\nJuly 2025\n\n\n\nTübingen, Germany\n\nVolunteer & Organizer – International science communication and public engagement platform highlighting women and non-binary scientists"
+  },
+  {
+    "objectID": "index.html#teaching-mentoring",
+    "href": "index.html#teaching-mentoring",
+    "title": "Salma M. Thalji",
+    "section": "Teaching & Mentoring",
+    "text": "Teaching & Mentoring\n\n\nThesis supervision – MPI Biological Cybernetics & Reutlingen University\n\n\n2018 – present\n\n\n\nGermany\n\nMentored & supervised: 1 Max Planck POSTECH Junior Fellow, 1 Erasmus+ post-graduate research project, 6 MSc theses\n\n\nMax Planck Institute for Biological Cybernetics – tSCN Unit\n\n\nTübingen, Germany\n\n\n\nEunhyo Kim. Advancing new methods for dim light melatonin onset (DLMO) analysis. (MPK program)\n\n\nOctober 2026 – March 2027\n\n\n\n\nChiara Zanoli. Cardiovascular and thermoregulatory physiology during Forced Desynchrony. (Erasmus+)\n\n\nApril 2026 – present\n\n\n\n\nDiana Glebowicz. Inference and validation of behavioral events in glucose dynamics.\n\n\nApril 2025 – October 2025\n\n\n\nReutlingen University – Department of Informatics\n\n\nReutlingen, Germany\n\n\n\nDominik Walczak. Neural network data generation for data-driven facial animations using facial action units.\n\n\n2020 – 2021\n\n\n\n\nTim Wiedemer. Motion capture driven avatar technology for virtual non-verbal real-time communication.\n\n\n2019 – 2020\n\n\n\n\nFrauke Grieble. Effects of self-perception on the experience of emotions via the presentation of an avatar.\n\n\n2018 – 2019\n\n\n\n\nSina Frommer. Development of a generalized tactile interface for sensory substitution of visual information.\n\n\n2018 – 2019\n\n\n\n\nMarkus Rehmann. Evaluating aftereffects of vibrotactile feedback on the waist for automated driving.\n\n\n2018\n\n\n\n\n\nUniversity lecturer – German Jordanian University, Department of Biomedical Engineering\n\n\n2011 – 2013\n\n\n\nAmman, Jordan\n\nDeveloped and taught senior undergraduate courses in Biosignals & Biosystems, Medical Instrumentation and Imaging\n\n\nHead Teaching Assistant – University of Illinois at Urbana-Champaign\n\n\n2005 – 2008\n\n\n\nUrbana-Champaign, USA\n\nCo-designed and led a laboratory course on development of breadboard circuits for probing physiological signals"
+  },
+  {
+    "objectID": "index.html#workshops-summer-schools",
+    "href": "index.html#workshops-summer-schools",
+    "title": "Salma M. Thalji",
+    "section": "Workshops & Schools",
+    "text": "Workshops & Schools\n\n\nVentureHER Summit – Max Planck Foundation Start-up Initiative\n\n\nNovember 2026\n\n\n\nMax Planck Institute for Empirical Aesthetics, Frankfurt am Main, Germany\n\n\n\nShort course: Machine learning of wearables in large scale biomedical studies\n\n\nSeptember 2026\n\n\n\nUniversity of Oxford, UK\n\n\n\nSSI Collaborations Workshop 2026: Strengthening the Research Software Community\n\n\nApril 2026\n\n\n\nBelfast, Northern Ireland\n\n\n\nYoung Entrepreneurs in Science Workshop: From Research to Innovator\n\n\nJune 2025\n\n\n\nOnline\n\n\n\nResearch Software Engineering Summer School\n\n\nSeptember 2024\n\n\n\nKIT, Karlsruhe, Germany\n\n\n\n5th Summer School on Computational Interaction\n\n\nJuly 2019\n\n\n\nColumbia University, NYC, USA"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Salma M. Thalji",
+    "section": "Skills",
+    "text": "Skills\nProgramming & software development: Python; R; MATLAB; C#; Unity; scientific software development; Git/GitHub version control; reproducible workflows\nScientific computing: Physiological signal processing; time-series analysis; wearable physiological and environmental data analysis; metadata and data standards\nSelected coursework: Digital Signal Processing; Advanced Statistics; Neural Data Analysis; Machine Learning; Neural Coding, Dynamics & Motor Control; Psychophysics\nLaboratory: Biophysiological signal recording & analysis; psychophysical experimentation; Vicon facial motion capture\nLanguages: English (Native); Arabic (Native); German (C1 CEFR); French (A1 CEFR)"
+  },
+  {
+    "objectID": "index.html#honors",
+    "href": "index.html#honors",
+    "title": "Salma M. Thalji",
+    "section": "Recent Honors",
+    "text": "Recent Honors\n\n\nCyber Valley AI Incubator, Batch 9 – Selected Team\n\n\nOctober 2026\n\n\nCompetitively selected as one of 7 teams from 66 applications to develop an AI venture at the intersection of environmental exposure, wearable data, and personalized health\n\n\nInstitute for Research Software Fellow 2026 – Competitive fellowship award (£4,000 project funding)\n\n\nDecember 2025\n\n\nFostering a community of practice around the development and reuse of research software in chronobiology\n\n\nRSE Community “Rising Star” Nominee – RSECon 2025\n\n\nAugust 2025\n\n\n\nUniversity of Warwick, UK"
   }
 ]
