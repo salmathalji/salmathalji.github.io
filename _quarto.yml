@@ -1,27 +1,46 @@
 project:
   type: website
-    
+  render:
+    - index.qmd
+
 website:
-  site-url: https://archaeothommy.github.io/
-  repo-url: https://github.com/archaeothommy/archaeothommy.github.io/
-  favicon: favicon.png
-  title: "Thomas Rose"
-  navbar:
+  title: "Salma Thalji | Research Profile"
+  site-url: https://salmathalji.github.io/
+  repo-url: https://github.com/salmathalji/salmathalji.github.io
+#  repo-url: put repo url here and delete previous line
+#  issue-url: put issue subpage here
+  repo-actions: [edit, issue]
+  page-navigation: true
+  bread-crumbs: true
+  navbar: 
     left:
-      - text: "My research"
-        href: index.qmd
-      - text: "About me"
-        href: about.qmd
-      - text: "Report"
-        href: assets/report.qmd
+      - href: index.qmd
+        text: CV
+      # - text: "About"
+      #   href: about.qmd
+      # - text: "License"
+      #   href: license.md
+      # - text: "Contributing"
+      #   href: contributing.qmd
+    right:
+      - icon: github
+        href: https://github.com/salmathalji/salmathalji.github.io
+#        href: put repo url here and delete previous line
+        aria-label: Quarto GitHub
 
 format:
   html:
-    theme: cosmo
-    css: styles.css
+    theme:
+      - cosmo
+      - brand
+    css: cv.css
     toc: true
-    link-external-newwindow: true
 
 execute:
   freeze: auto
+
   
+date: last-modified
+
+language:
+  title-block-published: "Last modified:"

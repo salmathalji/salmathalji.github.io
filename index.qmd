@@ -1,11 +1,352 @@
 ---
-pagetitle: "Thomas Rose"
+format:
+  html:
+    toc: false
+    page-layout: full
+    number-sections: false
 ---
 
-# This is the Home page of your web site. 
+::: {.cv-header}
+# Salma M. Thalji
 
-Don't forget to update the YAML configuration of the webpage in the _quarto.yml and on this page! You can also try out different themes in the configuration file. The available themes are listed at <https://quarto.org/docs/output-formats/html-themes.html#overview>
+_PhD Candidate in Neural Information Processing_  
+Circadian Neuroscience · Research Software Engineering
 
-To learn more about quarto: <https://quarto.org>
+University of Tübingen · Max Planck Institute for Biological Cybernetics · Technical University of Munich  
+📧 [salma.thalji@tum.de](mailto:salma.thalji@tum.de)
+[ORCID](https://orcid.org/0009-0002-7320-9289)
+[LinkedIn](https://www.linkedin.com/in/salma-thalji)
+:::
 
-Include here anything that might be of interest, such as projects, publications, ... 
+## Vision
+
+Drawing on my training in electrical engineering, neuroinformatics and circadian neuroscience, my vision is to help create a world where people can clearly understand how their everyday environments influence their wellbeing. I want wearable sensing, computational methods and AI to transform continuously monitored physiological signals, behavioral habits and environmental exposures into insights that feel personal, practical, and empowering. I’m committed to being a leader in the health exposome movement and designing inclusive tools that honor gender, cultural and environmental diversity.
+
+## Snapshot
+
+- **Areas:** Circadian neuroscience; neuroinformatics; physiological and environmental sensing; research software engineering
+- **Current roles:**
+  - **Research Software Engineer**, _Translational Sensory & Circadian Neuroscience Unit (tSCN)_, Technical University of Munich
+  - **PhD Researcher**, _Translational Sensory & Circadian Neuroscience Unit (tSCN)_, Max Planck Institute for Biological Cybernetics
+- **Interests:** Health wearables; exposome science; computational chronobiology; inclusive technology design; open science
+
+## Education
+
+### Eberhard Karls University of Tübingen – Graduate Training Centre of Neuroscience
+
+<div class="cv-item-header">
+  <div><strong>Doctoral Student, Neural Information Processing</strong></div>
+  <div class="cv-item-date">April 2019 – present</div>
+</div>
+<div class="cv-item-location">Tübingen, Germany</div>
+
+- Advisor: **Prof. Dr. Manuel Spitschan** (January 2024 – present)  
+- Advisors: **Prof. Dr. Andreas Bartels** / **Prof. Dr.-Ing. Cristóbal Curio** (April 2019 – December 2023)
+  <span class="cv-advisor-note"><em>Due to end of funding and support, switched PhD project</em></span>
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>Master of Science, Neural Information Processing</strong></div>
+  <div class="cv-item-date">December 2017</div>
+</div>
+
+- Overall Grade: **1.4** (German system)
+
+### University of Illinois – Department of Electrical & Computer Engineering
+
+<div class="cv-item-header">
+  <div><strong>Graduate Researcher, Electrical Engineering</strong></div>
+  <div class="cv-item-date">August 2006 – August 2010</div>
+</div>
+<div class="cv-item-location">Urbana-Champaign, IL, USA</div>
+
+- Emphasis: Neural Signal Processing  
+- GPA: **3.79 / 4.00**
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>Bachelor of Science, Electrical Engineering, with Honors</strong></div>
+  <div class="cv-item-date">August 2002 – May 2006</div>
+</div>
+
+- Minors: Bioengineering; Technology & Management  
+- GPA: **3.76 / 4.00**
+
+## Doctoral Research Experience
+
+### Translational Sensory & Circadian Neuroscience Unit (tSCN Unit)
+
+<div class="cv-item-header">
+  <div><strong>Research Software Engineer – Technical University of Munich</strong></div>
+  <div class="cv-item-date">February 2025 – present</div>
+</div>
+<div class="cv-item-location">Munich & Tübingen, Germany</div>
+
+**Project: GLEE (Global Light Exposure and Experience)**
+
+*An international open-science initiative developing interoperable infrastructure for wearable light exposure and optical radiation research*
+
+- Lead the development of the Global Light Commons, an open-source ecosystem for standardized metadata, validation, discovery, and analysis of wearable light exposure datasets
+- Collaborate with international researchers to develop community standards supporting interoperable light exposure and exposome research
+- Develop software infrastructure for large-scale validation and characterization of wearable light exposure datasets
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>PhD Researcher – Max Planck Institute for Biological Cybernetics</strong></div>
+  <div class="cv-item-date">January 2024 – present</div>
+</div>
+
+**Research focus:** Wearable light exposure, physiological signal processing, and circadian neuroscience
+
+- Characterize temporal patterns of real-world wearable light exposure to identify person-specific exposure profiles and examine their relationships with sleep-wake behavior and circadian timing
+- Developed dlmoR, an open-source R package for reproducible estimation of dim light melatonin onset (DLMO), published in the *Journal of Biological Rhythms*
+- Co-led physiological data collection during a forced desynchrony protocol and analyzed multimodal physiological datasets: continuous glucose monitoring, temperature, electrocardiography, blood pressure
+
+### Cognitive Systems Laboratory
+
+<div class="cv-item-header">
+  <div><strong>Graduate Researcher – University of Tübingen / Reutlingen University</strong></div>
+  <div class="cv-item-date">April 2019 – December 2024</div>
+</div>
+<div class="cv-item-location">Tübingen / Reutlingen, Germany</div>
+
+**Research focus:** Facial visuomotor adaptation and vibrotactile perceptual aftereffects
+
+- Built Python pipelines for extracting facial kinematics from real-time facial motion capture (VICON) and toolkits for behavioral and motion signal processing
+- Designed Unity-based visuomotor adaptation and tactile psychophysics experiments
+
+## Select Research Outputs
+
+### Peer-reviewed publications {#publications}
+
+- **Thalji, S. M.**, & Spitschan, M. (2026). *dlmoR: An open-source R package for the dim-light melatonin onset (DLMO) hockey-stick method.* *Journal of Biological Rhythms, 41*(3), 301–323. <https://doi.org/10.1177/07487304251389994>
+
+- Spitschan, M., Biller, A. M., Broszio, K., Fischer, E., Hegewald, J., Rabstein, S., Saathoff, E., Smolders, K., **Thalji, S. M.**, Weigelt, S., & Weiskopf, D. (2026). *Ocular light and optical radiation exposure as a modifiable environmental determinant of health: Expert consensus on research gaps and priorities.* *BMC Medicine, 24*, 119. <https://doi.org/10.1186/s12916-025-04608-8>
+
+### Preprints
+
+- Heinrichs, H. S.<sup>†</sup>, Zanoli, C.<sup>†</sup>, **Thalji, S. M.**<sup>†</sup>, Gagelmann, L., Kilic, E., & Spitschan, M. (2026). *Circadian multimodal physiological, ocular and behavioural data from a 40-hour forced-desynchrony protocol.* *bioRxiv*. <https://doi.org/10.64898/2026.10.28.762537>\
+  <sup>†</sup> contributed equally and share first authorship
+
+### Manuscript in preparation
+
+- **Thalji, S. M.**, Zauner, J., Tsukimori, E., & Spitschan, M. *The Global Light Commons: An infrastructure and community framework for light exposure in human exposome research.* Manuscript in preparation for submission to *Scientific Data*.
+
+
+### Oral presentations {#selected-conference-contributions}
+
+- **Thalji, S. M.** (2026, March 4). *An integrated open-source ecosystem for the storage and analysis of light exposure and visual experience data.* deRSE Conference 2026, Young Researchers Present Domain Applications Session, University of Stuttgart, Germany.
+
+### Poster presentations
+
+- **Thalji, S. M.**, Zauner, J., Tsukimori, E., Akuffo, K., Didikoglu, A., Kalavally, V., Ostrin, L., Patterson Gentile, C., Sancho Salas, A., van Duijnhoven, J., & Spitschan, M. (2026, September 11–13).
+  *Reproducible and interoperable light exposomics with the Global Light Commons.*\
+  37th Annual Meeting of the Society for Light, Rhythms, and Circadian Health (SLRCH 2026), Milan, Italy.
+
+- **Thalji, S. M.**, Zauner, J., Tsukimori, E., & Spitschan, M. (2026, April 27–29).
+  *Global Light Commons: An infrastructure and community framework for light exposure in human exposome research.*\
+  The Global Exposome Summit 2026, Sitges, Spain.
+
+- **Thalji, S. M.**, Tsukimori, E., Zauner, J., & Spitschan, M. (2026, February 25–26).
+  *Global Light Commons: Eine Open-Source-Infrastruktur für reproduzierbare und interoperable Lichtexpositionsforschung.*\
+  13th Symposium Licht und Gesundheit (LuG 2026), Dortmund, Germany.
+
+- **Thalji, S. M.**, & Spitschan, M. (2025, August 24–28).
+  *dlmoR: An open-source R package for the dim-light melatonin onset (DLMO) hockey-stick method.*  
+  XVIII Congress of the European Biological Rhythms Society (EBRS 2025), Lübeck, Germany.
+
+- **Thalji, S. M.**, Heinrichs, H. S., & Spitschan, M. (2024, June 20–22).
+  *Estimating the downstream perturbative effects of light stimuli used to probe the circadian modulation of retinal function.*  
+  35th Annual Meeting of the Society for Light Treatment and Biological Rhythms (SLTBR 2024), Prague, Czech Republic.
+
+- **Thalji, S. M.**, Rehmann, M., & Curio, C. (2020, September).
+  *Perceptual tactile aftereffects around the waist: Insights on the design of stimulation type.*  
+  Eurohaptics Conference 2020, Leiden, The Netherlands.
+
+## Leadership & Engagement
+
+<div class="cv-item-header">
+  <div><strong>Institute for Research Software Fellow – UK Institute for Research Software (2026 cohort)</strong></div>
+  <div class="cv-item-date">December 2025 – present</div>
+</div>
+
+Leading the development of a chronobiology community of practice that embraces research software as an integral part of scientific practice and promotes shared, reusable tools as scientific assets
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>Workshop Co-lead – SSI Collaborations Workshop 2026 (CW26)</strong></div>
+  <div class="cv-item-date">April 2026</div>
+</div>
+<div class="cv-item-location">Belfast, Northern Ireland</div>
+
+*RSE across languages: How do we strengthen collaboration and community?* – spoken-language diversity and inclusion
+
+<div class="cv-item-header">
+  <div><strong>Open Science Days – Max Planck Digital Library</strong></div>
+  <div class="cv-item-date">November 2025</div>
+</div>
+<div class="cv-item-location">Harnack-Haus, Berlin, Germany</div>
+
+Lightning Talk Speaker – _Global Light Commons: Open Science and Epistemic Equity_
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>37th Annual Meeting of the Society for Light, Rhythms, and Circadian Health (SLRCH 2026)</strong></div>
+  <div class="cv-item-date">September 2026</div>
+</div>
+<div class="cv-item-location">Milan, Italy</div>
+
+Panel Moderator/Co-Chair – *Data, Devices, and Drug Timing: Innovations in Chronotherapy*
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>Congress of the European Biological Rhythms Society 2025</strong></div>
+  <div class="cv-item-date">August 2025</div>
+</div>
+<div class="cv-item-location">Lübeck, Germany</div>
+
+Panel Moderator/Co-Chair – Symposium 7: _Circadian Medicine – Detecting the Clock_
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>Soapbox Science</strong></div>
+  <div class="cv-item-date">July 2025</div>
+</div>
+<div class="cv-item-location">Tübingen, Germany</div>
+
+Volunteer & Organizer – International science communication and public engagement platform highlighting women and non-binary scientists
+
+## Teaching & Mentoring
+
+<div class="cv-item-header">
+  <div><strong>Thesis supervision</strong> – MPI Biological Cybernetics & Reutlingen University</div>
+  <div class="cv-item-date">2018 – present</div>
+</div>
+<div class="cv-item-location">Germany</div>
+
+**Mentored & supervised:** 1 Max Planck POSTECH Junior Fellow, 1 Erasmus+ post-graduate research project, 6 MSc theses
+
+<div class="cv-supervision-details">
+<div class="cv-supervision-group">Max Planck Institute for Biological Cybernetics – tSCN Unit</div>
+<div class="cv-item-location">Tübingen, Germany</div>
+
+<div class="cv-supervision-entry">
+  <div>Eunhyo Kim. <em>Advancing new methods for dim light melatonin onset (DLMO) analysis.</em> (MPK program)</div>
+  <div class="cv-item-date">October 2026 – March 2027</div>
+</div>
+<div class="cv-supervision-entry">
+  <div>Chiara Zanoli. <em>Cardiovascular and thermoregulatory physiology during Forced Desynchrony.</em> (Erasmus+)</div>
+  <div class="cv-item-date">April 2026 – present</div>
+</div>
+<div class="cv-supervision-entry">
+  <div>Diana Glebowicz. <em>Inference and validation of behavioral events in glucose dynamics.</em></div>
+  <div class="cv-item-date">April 2025 – October 2025</div>
+</div>
+
+<div class="cv-supervision-group">Reutlingen University – Department of Informatics</div>
+<div class="cv-item-location">Reutlingen, Germany</div>
+
+<div class="cv-supervision-entry">
+  <div>Dominik Walczak. <em>Neural network data generation for data-driven facial animations using facial action units.</em></div>
+  <div class="cv-item-date">2020 – 2021</div>
+</div>
+<div class="cv-supervision-entry">
+  <div>Tim Wiedemer. <em>Motion capture driven avatar technology for virtual non-verbal real-time communication.</em></div>
+  <div class="cv-item-date">2019 – 2020</div>
+</div>
+<div class="cv-supervision-entry">
+  <div>Frauke Grieble. <em>Effects of self-perception on the experience of emotions via the presentation of an avatar.</em></div>
+  <div class="cv-item-date">2018 – 2019</div>
+</div>
+<div class="cv-supervision-entry">
+  <div>Sina Frommer. <em>Development of a generalized tactile interface for sensory substitution of visual information.</em></div>
+  <div class="cv-item-date">2018 – 2019</div>
+</div>
+<div class="cv-supervision-entry">
+  <div>Markus Rehmann. <em>Evaluating aftereffects of vibrotactile feedback on the waist for automated driving.</em></div>
+  <div class="cv-item-date">2018</div>
+</div>
+</div>
+
+<div class="cv-item-header cv-teaching-role">
+  <div><strong>University lecturer</strong> – German Jordanian University, Department of Biomedical Engineering</div>
+  <div class="cv-item-date">2011 – 2013</div>
+</div>
+<div class="cv-item-location">Amman, Jordan</div>
+
+Developed and taught senior undergraduate courses in Biosignals & Biosystems, Medical Instrumentation and Imaging
+
+<div class="cv-item-header cv-teaching-role">
+  <div><strong>Head Teaching Assistant</strong> – University of Illinois at Urbana-Champaign</div>
+  <div class="cv-item-date">2005 – 2008</div>
+</div>
+<div class="cv-item-location">Urbana-Champaign, USA</div>
+
+Co-designed and led a laboratory course on development of breadboard circuits for probing physiological signals
+
+## Workshops & Schools {#workshops-summer-schools}
+
+<div class="cv-item-header">
+  <div><strong>VentureHER Summit – Max Planck Foundation Start-up Initiative</strong></div>
+  <div class="cv-item-date">November 2026</div>
+</div>
+<div class="cv-item-location">Max Planck Institute for Empirical Aesthetics, Frankfurt am Main, Germany</div>
+
+<div class="cv-item-header">
+  <div><strong>Short course: Machine learning of wearables in large scale biomedical studies</strong></div>
+  <div class="cv-item-date">September 2026</div>
+</div>
+<div class="cv-item-location">University of Oxford, UK</div>
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>SSI Collaborations Workshop 2026: Strengthening the Research Software Community</strong></div>
+  <div class="cv-item-date">April 2026</div>
+</div>
+<div class="cv-item-location">Belfast, Northern Ireland</div>
+
+<div class="cv-item-header">
+  <div><strong>Young Entrepreneurs in Science Workshop: From Research to Innovator</strong></div>
+  <div class="cv-item-date">June 2025</div>
+</div>
+<div class="cv-item-location">Online</div>
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>Research Software Engineering Summer School</strong></div>
+  <div class="cv-item-date">September 2024</div>
+</div>
+<div class="cv-item-location">KIT, Karlsruhe, Germany</div>
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>5th Summer School on Computational Interaction</strong></div>
+  <div class="cv-item-date">July 2019</div>
+</div>
+<div class="cv-item-location">Columbia University, NYC, USA</div>
+  
+
+## Skills
+
+**Programming & software development:** Python; R; MATLAB; C#; Unity; scientific software development; Git/GitHub version control; reproducible workflows
+
+**Scientific computing:** Physiological signal processing; time-series analysis; wearable physiological and environmental data analysis; metadata and data standards
+
+**Selected coursework:** Digital Signal Processing; Advanced Statistics; Neural Data Analysis; Machine Learning; Neural Coding, Dynamics & Motor Control; Psychophysics
+
+**Laboratory:** Biophysiological signal recording & analysis; psychophysical experimentation; Vicon facial motion capture
+
+**Languages:** English (Native); Arabic (Native); German (C1 CEFR); French (A1 CEFR)
+
+## Recent Honors {#honors}
+
+<div class="cv-item-header">
+  <div><strong>Cyber Valley AI Incubator, Batch 9 – Selected Team</strong></div>
+  <div class="cv-item-date">October 2026</div>
+</div>
+
+Competitively selected as one of 7 teams from 66 applications to develop an AI venture at the intersection of environmental exposure, wearable data, and personalized health
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>Institute for Research Software Fellow 2026 – Competitive fellowship award (£4,000 project funding)</strong></div>
+  <div class="cv-item-date">December 2025</div>
+</div>
+
+Fostering a community of practice around the development and reuse of research software in chronobiology
+
+<div class="cv-item-header cv-item-subblock">
+  <div><strong>RSE Community “Rising Star” Nominee – RSECon 2025</strong></div>
+  <div class="cv-item-date">August 2025</div>
+</div>
+<div class="cv-item-location">University of Warwick, UK</div>
+
